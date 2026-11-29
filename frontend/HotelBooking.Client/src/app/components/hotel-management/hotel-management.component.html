@@ -1,0 +1,123 @@
+<div class="container">
+
+  <h1>Hotel Management</h1>
+
+  <p class="message">{{ message }}</p>
+
+  <div class="form-container">
+
+    <h2>
+      {{ editingId === null ? 'Add New Hotel' : 'Update Hotel' }}
+    </h2>
+
+    <form (ngSubmit)="saveHotel()" #hotelForm="ngForm">
+
+      <input
+        type="text"
+        name="hotelName"
+        placeholder="Hotel Name"
+        [(ngModel)]="hotel.hotelName"
+        required>
+
+      <textarea
+        name="description"
+        placeholder="Description"
+        [(ngModel)]="hotel.description">
+      </textarea>
+
+      <input
+        type="text"
+        name="address"
+        placeholder="Address"
+        [(ngModel)]="hotel.address"
+        required>
+
+      <input
+        type="text"
+        name="city"
+        placeholder="City"
+        [(ngModel)]="hotel.city"
+        required>
+
+      <input
+        type="text"
+        name="state"
+        placeholder="State"
+        [(ngModel)]="hotel.state"
+        required>
+
+      <input
+        type="text"
+        name="country"
+        placeholder="Country"
+        [(ngModel)]="hotel.country"
+        required>
+
+      <input
+        type="text"
+        name="phoneNumber"
+        placeholder="Phone Number"
+        [(ngModel)]="hotel.phoneNumber"
+        required>
+
+      <input
+        type="email"
+        name="email"
+        placeholder="Email"
+        [(ngModel)]="hotel.email">
+
+      <input
+        type="number"
+        name="rating"
+        placeholder="Rating"
+        min="0"
+        max="5"
+        step="0.1"
+        [(ngModel)]="hotel.rating"
+        required>
+
+      <button type="submit" [disabled]="hotelForm.invalid">
+        {{ editingId === null ? 'Add Hotel' : 'Update Hotel' }}
+      </button>
+
+      <button
+        type="button"
+        class="cancel"
+        *ngIf="editingId !== null"
+        (click)="resetForm()">
+        Cancel
+      </button>
+
+    </form>
+
+  </div>
+
+  <h2>Available Hotels</h2>
+
+  <div class="hotel-list">
+
+    <div class="hotel-card" *ngFor="let h of hotels">
+
+      <h3>{{ h.hotelName }}</h3>
+
+      <p>{{ h.description }}</p>
+
+      <p><strong>Location:</strong> {{ h.city }}, {{ h.state }}</p>
+
+      <p><strong>Address:</strong> {{ h.address }}</p>
+
+      <p><strong>Phone:</strong> {{ h.phoneNumber }}</p>
+
+      <p><strong>Rating:</strong> {{ h.rating }} / 5</p>
+
+      <button (click)="editHotel(h)">Edit</button>
+
+      <button class="delete" (click)="deleteHotel(h.hotelId)">
+        Delete
+      </button>
+
+    </div>
+
+  </div>
+
+</div>
