@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "HnM4btHM89k=",
+  "dgSpecHash": "PiKtBZeVMD0=",
   "success": true,
-  "projectFilePath": "C:\\Users\\saras\\source\\repos\\FoodMenuManagementSystem\\backend\\HotelBooking.API\\HotelBooking.API\\HotelBooking.API.csproj",
+  "projectFilePath": "C:\\Users\\saras\\HotelBookingSystem\\backend\\HotelBooking.API\\HotelBooking.API.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\saras\\.nuget\\packages\\azure.core\\1.50.0\\azure.core.1.50.0.nupkg.sha512",
     "C:\\Users\\saras\\.nuget\\packages\\azure.identity\\1.17.1\\azure.identity.1.17.1.nupkg.sha512",

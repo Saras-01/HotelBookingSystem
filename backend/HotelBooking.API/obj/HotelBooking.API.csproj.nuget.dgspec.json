@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\saras\\source\\repos\\FoodMenuManagementSystem\\backend\\HotelBooking.API\\HotelBooking.API\\HotelBooking.API.csproj": {}
+    "C:\\Users\\saras\\HotelBookingSystem\\backend\\HotelBooking.API\\HotelBooking.API.csproj": {}
   },
   "projects": {
-    "C:\\Users\\saras\\source\\repos\\FoodMenuManagementSystem\\backend\\HotelBooking.API\\HotelBooking.API\\HotelBooking.API.csproj": {
+    "C:\\Users\\saras\\HotelBookingSystem\\backend\\HotelBooking.API\\HotelBooking.API.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\saras\\source\\repos\\FoodMenuManagementSystem\\backend\\HotelBooking.API\\HotelBooking.API\\HotelBooking.API.csproj",
+        "projectUniqueName": "C:\\Users\\saras\\HotelBookingSystem\\backend\\HotelBooking.API\\HotelBooking.API.csproj",
         "projectName": "HotelBooking.API",
-        "projectPath": "C:\\Users\\saras\\source\\repos\\FoodMenuManagementSystem\\backend\\HotelBooking.API\\HotelBooking.API\\HotelBooking.API.csproj",
+        "projectPath": "C:\\Users\\saras\\HotelBookingSystem\\backend\\HotelBooking.API\\HotelBooking.API.csproj",
         "packagesPath": "C:\\Users\\saras\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\saras\\source\\repos\\FoodMenuManagementSystem\\backend\\HotelBooking.API\\HotelBooking.API\\obj\\",
+        "outputPath": "C:\\Users\\saras\\HotelBookingSystem\\backend\\HotelBooking.API\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
